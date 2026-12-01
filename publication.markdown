@@ -8,9 +8,12 @@ layout: default
 
 1. S. Takabe, S. Arai, and T. Wadayama, "Physics-Aware Linearized ADMM and Its Unrolling," EUSIPCO 2026. (see also <https://arxiv.org/abs/2606.01652>)
 
-<br>
+2. T. Miyata, S. Arai, and S. Takabe, "Refined gradient-based temperature optimization for the replica-exchange Monte Carlo method," Physical Review E, vol.114, p.065302, 2026.
 
+<br>
 +国内発表（Pはポスター）
+7. (P) 箕田遼，荒井俊太，髙邉賢史，"二値化正則化を用いたPhysics-Aware近接勾配法による分子通信における信号復元", 信号処理シンポジウム, Dec. 2026.
+6. (P) 森丈彦，荒井俊太，髙邉賢史，"確率的自動微分を用いたシミュレーテッドアニーリングの温度スケジュールの学習", 信号処理シンポジウム, Dec. 2026.
 5. (P) 片山康大，荒井俊太，髙邉賢史，"複数車両巡回セールスマン問題のためのグラフニューラルネットワークを用いた教師なし学習手法", IBIS2026, Oct. 2026.
 4. (P) 宮田竜弥，荒井俊太，髙邉賢史，"レプリカ交換法における勾配ベース温度最適化手法の改良", IBIS2026, Oct. 2026.
 3. (P) 森丈彦，荒井俊太，髙邉賢史，"確率的自動微分を用いたシミュレーテッドアニーリングの温度スケジュールの学習", IBIS2026, Oct. 2026.
@@ -18,7 +21,6 @@ layout: default
 1. 髙邉賢史，荒井俊太，和田山正，"偏微分方程式に基づく観測過程の逆問題のための学習可能線形化ADMMアルゴリズム", 電子情報通信学会信号処理研究会, Jun. 2026.
 
 <br>
-
 +misc.
 
 1. 髙邉賢史，"学習とエネルギー 統計力学で理解するAI"，現代化学，2026年7月号，2026.
@@ -39,7 +41,6 @@ layout: default
 4. S. Sugiyama, S. Arai, and S. Takabe, "Exact 1-Bit Precoding for MIMO System by Deep Learning-Based Branching Variable Selection," IEEE ICCT-Pacific, 2026.
 
 <br>
-
 +国内発表（Pはポスター）
 7. 杉山生龍，荒井俊太，髙邉賢史，"機械学習による分枝変数選択を用いたMIMOのための1ビットプリコーディングの高速化"，情報理論とその応用シンポジウム(SITA2025), Nov. 2025.
 6. (P) 萩原涼，荒井俊太，髙邉賢史，"サンプリングに基づく組合せ最適化ソルバーの収束加速と転移学習による量子アニーラへの応用"，情報理論とその応用シンポジウム(SITA2025), Nov. 2025.
@@ -63,7 +64,6 @@ layout: default
 3. S. Arai, S. Takabe, "Deep unfolded local quantum annealing," Physical Review Research, vol. 6, p. 043325, 2024.
 
 <br>
-
 +国内発表（Pはポスター）
 
 7. (P) 萩原涼，荒井俊太，高邉賢史，"量子アニーラーを用いた深層展開型組合せ最適化ソルバーの不等式製薬問題への適用"，量子アニーリング研究会，Feb. 2025.
@@ -75,7 +75,6 @@ layout: default
 1. 萩原涼，荒井俊太，髙邉賢史，"量子アニーラーを用いた深層展開型組合せ最適化ソルバーのための転移学習", 電子情報通信学会信号処理研究会, Aug. 2024.
 
 <br>
-
 +misc.
 
 1. 高邉賢史，"深層展開の基礎と展望"，システム/制御/情報，68巻11号，2024. (招待論文)
@@ -92,7 +91,6 @@ layout: default
 1. T. Wadayama, Satoshi Takabe. "Proximal Decoding for LDPC Codes", IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. E106-A, No. 3, pp. 359-367, Mar. 2023.（電子情報通信学会論文賞）
 
 <br>
-
 +国内発表（Pはポスター）
 
 6. 萩原涼，髙邉賢史，"モンテカルロ法に基づく勾配降下法の深層展開による収束加速"，日本物理学会春季大会，Mar. 2024.
@@ -114,7 +112,6 @@ layout: default
 3. T. Wadayama, Satoshi Takabe. "Proximal Decoding for LDPC Codes", IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. E106-A, No. 3, pp. 359-367, Mar. 2023.
 
 <br>
-
 +国内発表（Pはポスター）
 
 1. 髙邉 賢史 "アドホックネットワークのランダムノード故障―連結性の理論解析―", ネットワーク科学研究会2022, Aug. 2022　[招待講演].
